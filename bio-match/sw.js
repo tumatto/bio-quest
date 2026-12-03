@@ -1,0 +1,5 @@
+const CACHE='bio-quest-match-v1';
+const ROOT=new URL('./',self.location.href), URLS=['index.html','questions.csv'].map(p=>new URL(p,ROOT).href);
+self.addEventListener('install',e=>e.waitUntil((async()=>{let c=await caches.open(CACHE);await Promise.all(URLS.map(async u=>{let r=await fetch(u,{cache:'reload'});if(!r.ok)throw Error('Install failed');await c.put(u,r)}));await self.skipWaiting()})()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('bio-quest-match-')&&k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
+self.addEventListener('fetch',e=>{let u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==ROOT.origin||!u.pathname.startsWith(ROOT.pathname))return;let target=e.request.mode==='navigate'?URLS[0]:u.pathname===new URL(URLS[1]).pathname?URLS[1]:null;if(!target)return;e.respondWith((async()=>{let c=await caches.open(CACHE);try{let r=await fetch(e.request,{cache:'no-store'});if(r.ok){await c.put(target,r.clone());return r}throw Error('Network response '+r.status)}catch(err){return await c.match(target)||Response.error()}})())});

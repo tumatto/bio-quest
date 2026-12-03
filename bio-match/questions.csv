@@ -1,0 +1,361 @@
+﻿Chủ đề,Từ khóa,Nội dung tương ứng
+Y dược,Insulin tái tổ hợp,"Hormone giúp hạ đường huyết, được sản xuất bằng công nghệ gene"
+Y dược,Vaccine bất hoạt,"Chế phẩm chứa tác nhân gây bệnh đã mất khả năng nhân lên, giúp kích thích miễn dịch"
+Y dược,Kháng sinh,Thuốc tiêu diệt hoặc ức chế sự phát triển của vi khuẩn
+Y dược,Tế bào gốc,Có khả năng tự đổi mới và biệt hóa
+Y dược,Kháng thể IgE,Loại kháng thể liên quan đến phản ứng dị ứng và đáp ứng chống ký sinh trùng
+Y dược,Kit thử thai,Phát hiện hormone hCG
+Y dược,Hemoglobin,Protein chứa nhóm heme có khả năng liên kết thuận nghịch với oxy
+Y dược,Huyết tương,Phần dịch của máu chứa các yếu tố đông máu
+Y dược,Tiểu cầu,Tham gia cầm máu
+Y dược,Hồng cầu,"Tế bào máu chứa huyết sắc tố, có chức năng vận chuyển oxy"
+Y dược,Bạch cầu,Tế bào tham gia bảo vệ cơ thể
+Y dược,Que thử đường huyết,Dùng phản ứng sinh hóa để xác định nồng độ glucose trong máu
+Y dược,Enzyme lactase,Phân giải đường lactose
+Y dược,Thuốc kháng virus,Ức chế quá trình nhân lên của virus
+Y dược,Kháng thể đơn dòng,Kháng thể có cùng tính đặc hiệu với một đích kháng nguyên
+Y dược,Liệu pháp gene,Can thiệp vật liệu di truyền để điều trị bệnh
+Y dược,Xét nghiệm PCR,Phát hiện vật liệu di truyền đích sau khi khuếch đại để hỗ trợ chẩn đoán
+Y dược,Băng hydrogel,Giữ ẩm cho vùng vết thương
+Y dược,Probiotic (lợi khuẩn),Vi sinh vật sống mang lại lợi ích sức khỏe khi dùng đủ lượng
+Y dược,Vaccine mRNA,Cung cấp RNA thông tin để tế bào tạo kháng nguyên kích thích miễn dịch
+Y dược,Vaccine HPV,Giúp phòng nhiễm các type virus HPV có trong vaccine
+Y dược,Vaccine viêm gan B,Giúp phòng bệnh do virus HBV gây ra
+Y dược,Interferon,Nhóm protein tín hiệu tham gia đáp ứng chống virus
+Y dược,Erythropoietin (EPO),Hormone kích thích cơ thể tạo hồng cầu
+Y dược,Hormone tăng trưởng (GH),Hormone tuyến yên thúc đẩy tăng trưởng cơ thể
+Y dược,Glucagon,Hormone giúp tăng đường huyết khi cần thiết
+Y dược,Melatonin,Hormone tham gia điều hòa nhịp ngủ và thức
+Y dược,Oxytocin,Hormone kích thích co tử cung và phản xạ tiết sữa
+Y dược,Albumin huyết thanh,Protein huyết tương góp phần duy trì áp suất keo của máu
+Y dược,Fibrin,Protein tạo mạng lưới trong cục máu đông
+Y dược,Kháng nguyên,Chất hoặc cấu trúc được hệ miễn dịch nhận diện đặc hiệu
+Y dược,Tế bào lympho B,Tế bào miễn dịch có thể biệt hóa thành tương bào tiết kháng thể
+Y dược,Tế bào lympho T gây độc,Tế bào miễn dịch có thể tiêu diệt tế bào nhiễm virus
+Y dược,Đại thực bào,Tế bào miễn dịch có khả năng thực bào mạnh
+Y dược,Kháng thể IgA,Loại kháng thể phổ biến trong dịch tiết niêm mạc
+Y dược,Kháng thể IgM,Loại kháng thể thường xuất hiện sớm trong đáp ứng miễn dịch nguyên phát
+Y dược,Histamine,Chất trung gian gây giãn mạch và góp phần tạo triệu chứng dị ứng
+Y dược,Heparin,Chất chống đông giúp hạn chế hình thành cục máu đông
+Y dược,Paracetamol,Thuốc giảm đau và hạ sốt
+Y dược,Thuốc kháng nấm,Thuốc dùng để điều trị các bệnh nhiễm nấm
+Y dược,Thuốc kháng histamine H1,Thuốc giúp giảm triệu chứng dị ứng bằng cách chẹn thụ thể H1
+Y dược,Penicillin,Nhóm kháng sinh ức chế tổng hợp thành tế bào vi khuẩn
+Y dược,Kháng thể kháng độc tố uốn ván,Trung hòa độc tố uốn ván chưa gắn vào mô
+Y dược,Viên sắt bổ sung,Cung cấp sắt để hỗ trợ tổng hợp huyết sắc tố khi thiếu sắt
+Y dược,Prebiotic,Cơ chất được vi sinh vật của cơ thể sử dụng chọn lọc và mang lại lợi ích sức khỏe
+Y dược,Vaccine giải độc tố,Chứa độc tố vi khuẩn đã được bất hoạt độc tính để tạo miễn dịch
+Y dược,Xét nghiệm ELISA,Dùng phản ứng nhận diện miễn dịch kết hợp tín hiệu enzyme để phân tích mẫu
+Y dược,Que thử kháng nguyên,Phát hiện nhanh protein đặc hiệu của tác nhân cần xét nghiệm
+Y dược,Xét nghiệm nhóm máu ABO,Xác định sự hiện diện của kháng nguyên A và B trên hồng cầu
+Y dược,Điện tâm đồ,Ghi nhận hoạt động điện của tim
+Y dược,Máy đo SpO₂,Ước tính độ bão hòa oxy của hemoglobin trong máu động mạch
+Y dược,Máy đo huyết áp,Đo áp lực máu tác động lên thành động mạch
+Y dược,Máy lọc máu,Hỗ trợ loại bỏ chất thải và nước dư khỏi máu khi thận suy
+Y dược,Ống nghe y tế,Hỗ trợ nghe âm thanh tim và phổi
+Y dược,Liposome,Túi có màng lipid kép có thể dùng để mang hoạt chất
+Y dược,Viên nang tan trong ruột,Dạng thuốc được thiết kế giải phóng hoạt chất sau khi qua dạ dày
+Y dược,Ghép tủy xương,Thay thế hoặc phục hồi hệ tạo máu bằng tế bào gốc tạo máu
+Y dược,Da nhân tạo,Vật liệu hoặc cấu trúc thay thế chức năng che phủ của da bị tổn thương
+Y dược,Chỉ khâu tự tiêu,Vật liệu khâu có thể phân hủy dần trong cơ thể
+Y dược,Y học cá thể hóa,Lựa chọn phương pháp điều trị dựa trên đặc điểm riêng của bệnh nhân
+Vi sinh vật,Nấm men,"Nấm đơn bào, một số loài tạo khí CO₂ làm nở bột bánh mì"
+Vi sinh vật,Vi khuẩn lactic,Tạo acid lactic trong lên men
+Vi sinh vật,Đĩa Petri,"Dụng cụ dạng đĩa có nắp, dùng chứa môi trường nuôi cấy hoặc mẫu"
+Vi sinh vật,Vi khuẩn đường ruột,"Vi khuẩn sống trong ruột, một số giúp tiêu hóa và bảo vệ sức khỏe"
+Vi sinh vật,Khuẩn lạc,Cụm tế bào vi sinh vật phát triển trên môi trường rắn
+Vi sinh vật,Bào tử,Cấu trúc giúp một số vi sinh vật tồn tại hoặc sinh sản
+Vi sinh vật,Virus cúm,Tác nhân gây bệnh cúm ở người và một số động vật
+Vi sinh vật,Kháng sinh đồ,Đánh giá mức độ nhạy cảm của vi khuẩn với kháng sinh
+Vi sinh vật,Nồi hấp tiệt trùng,Tiệt trùng bằng hơi nước ở nhiệt độ và áp suất cao
+Vi sinh vật,Tủ ấm,Duy trì nhiệt độ phù hợp cho nuôi cấy
+Vi sinh vật,Que cấy vòng,Chuyển một lượng nhỏ vi sinh vật giữa các môi trường
+Vi sinh vật,Que trải,Dàn đều mẫu trên bề mặt thạch
+Vi sinh vật,Môi trường thạch,Môi trường nuôi cấy rắn thường được làm đông bằng agar
+Vi sinh vật,Nấm mốc,Nấm thường phát triển dạng sợi
+Vi sinh vật,Vi khuẩn cố định đạm,Chuyển nitơ trong không khí thành amoniac
+Vi sinh vật,Thực khuẩn thể,Virus lây nhiễm vi khuẩn
+Vi sinh vật,Nhuộm Gram,Phân biệt hai nhóm vi khuẩn theo đặc điểm thành tế bào
+Vi sinh vật,Pasteur hóa,Xử lý nhiệt có kiểm soát để giảm vi sinh vật gây bệnh và hư hỏng
+Vi sinh vật,Tảo vi thể,Sinh vật quang hợp kích thước hiển vi
+Vi sinh vật,Vi sinh vật kỵ khí,Vi sinh vật có thể sinh trưởng khi không có oxy
+Vi sinh vật,Kính hiển vi quang học,Dùng ánh sáng và hệ thấu kính để quan sát vật thể nhỏ
+Vi sinh vật,Micropipette,Hút và chuyển thể tích chất lỏng rất nhỏ một cách chính xác
+Vi sinh vật,Máy vortex,Trộn nhanh chất lỏng trong ống bằng chuyển động xoáy
+Vi sinh vật,Tủ an toàn sinh học cấp II,Bảo vệ người thao tác và mẫu bằng dòng khí được lọc thích hợp
+Vi sinh vật,Que tăm bông lấy mẫu,Thu mẫu từ bề mặt bằng đầu bông
+Vi sinh vật,Dầu soi kính hiển vi,Giảm khúc xạ ánh sáng giữa tiêu bản và vật kính dầu
+Vi sinh vật,Lam kính,Tấm kính phẳng dùng đặt mẫu quan sát dưới kính hiển vi
+Vi sinh vật,Lamen,Tấm kính mỏng phủ lên mẫu trên lam kính
+Vi sinh vật,Môi trường lỏng,Môi trường dinh dưỡng nuôi vi sinh vật không có chất làm đông
+Vi sinh vật,Môi trường chọn lọc,Hạn chế một số nhóm vi sinh vật để ưu tiên nhóm cần nuôi
+Vi sinh vật,Môi trường phân biệt,Giúp nhận biết các nhóm vi sinh vật qua đặc điểm phản ứng trên môi trường
+Vi sinh vật,Nuôi cấy thuần,Nuôi một loại vi sinh vật không lẫn loại khác
+Vi sinh vật,Đếm khuẩn lạc,Ước tính số đơn vị hình thành khuẩn lạc trên đĩa nuôi cấy
+Vi sinh vật,CFU,Đơn vị biểu thị khả năng hình thành khuẩn lạc của vi sinh vật sống
+Vi sinh vật,Cầu khuẩn,Vi khuẩn có hình cầu hoặc gần hình cầu
+Vi sinh vật,Trực khuẩn,Vi khuẩn có dạng que
+Vi sinh vật,Xoắn khuẩn,Vi khuẩn có hình dạng xoắn
+Vi sinh vật,Roi vi khuẩn,Cấu trúc hỗ trợ nhiều vi khuẩn di chuyển
+Vi sinh vật,Vỏ nhầy vi khuẩn,Lớp bao ngoài giúp một số vi khuẩn bám dính và tránh tác động bất lợi
+Vi sinh vật,Màng sinh học (biofilm),Quần thể vi sinh vật bám trên bề mặt trong chất nền do chúng tạo ra
+Vi sinh vật,Sợi nấm (hypha),Cấu trúc dạng sợi tạo nên hệ sợi của nhiều loài nấm
+Vi sinh vật,Vi khuẩn hiếu khí bắt buộc,Cần oxy để sinh trưởng
+Vi sinh vật,Vi khuẩn kỵ khí tùy nghi,Có thể sinh trưởng cả khi có hoặc không có oxy
+Vi sinh vật,Vi sinh vật ưa nhiệt,Sinh trưởng tốt ở nhiệt độ tương đối cao
+Vi sinh vật,Vi sinh vật ưa mặn,Thích nghi với môi trường có nồng độ muối cao
+Vi sinh vật,Vi sinh vật ưa acid,Sinh trưởng tối ưu trong môi trường pH thấp
+Vi sinh vật,Escherichia coli,Loài vi khuẩn đường ruột thường được dùng làm sinh vật mô hình trong nghiên cứu gene
+Vi sinh vật,Lactobacillus delbrueckii subsp. bulgaricus,Vi khuẩn thường phối hợp với liên cầu khuẩn để làm sữa chua
+Vi sinh vật,Penicillium roqueforti,Nấm mốc góp phần tạo vân xanh và hương vị phô mai xanh
+Vi sinh vật,Aspergillus oryzae,Nấm mốc koji dùng trong sản xuất tương và miso
+Vi sinh vật,Acetobacter,Chi vi khuẩn có thể oxy hóa ethanol thành acid acetic
+Vi sinh vật,Rhizobium,Chi vi khuẩn thường cộng sinh tạo nốt sần ở cây họ đậu
+Vi sinh vật,Vi khuẩn lam,Nhóm vi khuẩn có khả năng quang hợp giải phóng oxy
+Vi sinh vật,Động vật nguyên sinh,Nhóm sinh vật nhân thực đơn bào có nhiều loài di chuyển và ăn mồi
+Vi sinh vật,Capsid,Vỏ protein bao quanh vật liệu di truyền của virus
+Vi sinh vật,Virus HIV,Tác nhân gây suy giảm miễn dịch mắc phải ở người
+Vi sinh vật,Virus dại,Virus gây bệnh dại ảnh hưởng nghiêm trọng đến hệ thần kinh
+Vi sinh vật,Khử trùng,Loại bỏ hoặc bất hoạt nhiều vi sinh vật gây bệnh nhưng không nhất thiết diệt mọi bào tử
+Vi sinh vật,Tiệt trùng,Loại bỏ hoặc tiêu diệt mọi dạng vi sinh vật sống kể cả nội bào tử
+Vi sinh vật,Chất bảo quản thực phẩm,Chất giúp hạn chế hư hỏng và kéo dài thời gian bảo quản thực phẩm
+Gene & tế bào,DNA,Lưu trữ thông tin di truyền
+Gene & tế bào,mRNA (RNA thông tin),Mang thông tin làm khuôn tổng hợp protein
+Gene & tế bào,Ribosome,Nơi tổng hợp protein
+Gene & tế bào,Ty thể,Bào quan tạo phần lớn ATP ở nhiều tế bào nhân thực hô hấp hiếu khí
+Gene & tế bào,Lục lạp,Bào quan thực hiện quang hợp
+Gene & tế bào,Màng tế bào,Kiểm soát trao đổi chất qua ranh giới tế bào
+Gene & tế bào,Nhân tế bào,Chứa phần lớn DNA của tế bào nhân thực
+Gene & tế bào,PCR,Khuếch đại đoạn DNA đích
+Gene & tế bào,Điện di DNA,Phân tách các đoạn DNA chủ yếu theo kích thước bằng điện trường trong gel
+Gene & tế bào,CRISPR-Cas,Công nghệ chỉnh sửa DNA tại vị trí đích nhờ RNA dẫn đường và protein Cas
+Gene & tế bào,Plasmid,"Phân tử DNA ngoài nhiễm sắc thể, thường dạng vòng, có khả năng sao chép độc lập"
+Gene & tế bào,Cừu Dolly,Động vật có vú đầu tiên được nhân bản từ tế bào soma trưởng thành
+Gene & tế bào,Nucleotide,Đơn vị cấu tạo của DNA và RNA
+Gene & tế bào,Nhân bản vô tính bằng chuyển nhân,Tạo cá thể có bộ gene trong nhân gần như giống cá thể cho nhân
+Gene & tế bào,Nguyên phân,Quá trình phân chia nhân giúp duy trì số lượng nhiễm sắc thể
+Gene & tế bào,Giảm phân,Giảm số lượng nhiễm sắc thể đi một nửa
+Gene & tế bào,Đột biến,Sự thay đổi trình tự DNA
+Gene & tế bào,Enzyme,Chất xúc tác sinh học
+Gene & tế bào,NanoDrop,Thiết bị đo nồng độ DNA hoặc RNA bằng hấp thụ ánh sáng với khoảng 1–2 µL mẫu
+Gene & tế bào,Nuôi cấy tế bào,Duy trì và phát triển tế bào ngoài cơ thể trong điều kiện kiểm soát
+Gene & tế bào,Gene,Đoạn DNA mang thông tin tạo sản phẩm chức năng
+Gene & tế bào,Nhiễm sắc thể,Cấu trúc chứa DNA và protein tổ chức thông tin di truyền
+Gene & tế bào,Genome,Toàn bộ vật liệu di truyền của một sinh vật
+Gene & tế bào,Adenine (A),Base purine bắt cặp với thymine trong DNA
+Gene & tế bào,Thymine (T),Base pyrimidine đặc trưng của DNA bắt cặp với adenine
+Gene & tế bào,Guanine (G),Base purine bắt cặp với cytosine
+Gene & tế bào,Cytosine (C),Base pyrimidine bắt cặp với guanine
+Gene & tế bào,Uracil (U),Base thường thay thế thymine trong RNA
+Gene & tế bào,tRNA (RNA vận chuyển),Mang amino acid đến ribosome trong quá trình dịch mã
+Gene & tế bào,rRNA (RNA ribosome),Thành phần RNA cấu trúc và xúc tác của ribosome
+Gene & tế bào,Phiên mã,Tổng hợp RNA dựa trên khuôn DNA
+Gene & tế bào,Dịch mã,Giải mã trình tự mRNA để tổng hợp chuỗi polypeptide
+Gene & tế bào,Sao chép DNA,Tạo bản sao của phân tử DNA trước phân chia tế bào
+Gene & tế bào,DNA polymerase,Enzyme tổng hợp mạch DNA mới từ khuôn DNA
+Gene & tế bào,RNA polymerase,Enzyme tổng hợp RNA từ khuôn DNA
+Gene & tế bào,DNA ligase,Enzyme nối các đoạn DNA bằng liên kết phosphodiester
+Gene & tế bào,Enzyme cắt giới hạn,Cắt DNA tại hoặc gần trình tự nhận diện đặc hiệu
+Gene & tế bào,Codon,Bộ ba nucleotide trên mRNA mã hóa amino acid hoặc tín hiệu kết thúc
+Gene & tế bào,Amino acid,Đơn vị cấu tạo của chuỗi polypeptide
+Gene & tế bào,Promoter,Vùng DNA giúp khởi đầu quá trình phiên mã
+Gene & tế bào,Intron,Đoạn RNA tiền thân thường bị loại bỏ khi cắt nối RNA
+Gene & tế bào,Exon,Đoạn trình tự được giữ lại trong RNA trưởng thành sau cắt nối
+Gene & tế bào,Telomere,Cấu trúc bảo vệ đầu mút nhiễm sắc thể tuyến tính
+Gene & tế bào,Histone,Protein giúp DNA ở tế bào nhân thực đóng gói thành chromatin
+Gene & tế bào,Bộ máy Golgi,Biến đổi và phân loại nhiều protein để vận chuyển đến đích
+Gene & tế bào,Lưới nội chất hạt,Hệ thống màng có ribosome bám giúp tổng hợp protein tiết và protein màng
+Gene & tế bào,Lưới nội chất trơn,Bào quan tham gia tổng hợp lipid và chuyển hóa một số chất
+Gene & tế bào,Lysosome,Bào quan chứa enzyme phân giải nhiều thành phần tế bào
+Gene & tế bào,Không bào trung tâm,Khoang lớn giúp duy trì sức trương ở nhiều tế bào thực vật
+Gene & tế bào,Thành tế bào thực vật,Lớp cấu trúc giàu cellulose giúp nâng đỡ và bảo vệ tế bào
+Gene & tế bào,Bộ xương tế bào,Mạng sợi protein giúp duy trì hình dạng và vận động tế bào
+Gene & tế bào,Apoptosis,Quá trình chết tế bào theo chương trình
+Gene & tế bào,Thụ tinh,Sự kết hợp giao tử để tạo hợp tử
+Gene & tế bào,Hợp tử,Tế bào đầu tiên hình thành sau thụ tinh
+Gene & tế bào,Giải trình tự DNA,Xác định thứ tự các nucleotide trong đoạn DNA
+Gene & tế bào,Dấu vân tay DNA,Phân biệt cá thể dựa trên các đặc điểm biến thiên của DNA
+Gene & tế bào,Protein GFP,Protein phát huỳnh quang xanh dùng làm dấu chỉ thị sinh học
+Gene & tế bào,Điện biến nạp,Dùng xung điện để hỗ trợ đưa vật liệu vào tế bào
+Gene & tế bào,Vector virus,Virus được cải biến để vận chuyển vật liệu di truyền vào tế bào đích
+Gene & tế bào,Tế bào iPS,Tế bào soma được tái lập trình về trạng thái đa năng
+Nông nghiệp,Nuôi cấy mô thực vật,Nuôi mô hoặc tế bào thực vật trên môi trường dinh dưỡng trong điều kiện vô trùng
+Nông nghiệp,Cây sạch virus,"Cây đã được loại bỏ virus đích, có thể tạo bằng nuôi cấy đỉnh sinh trưởng và kiểm tra virus"
+Nông nghiệp,Phân bón vi sinh,Chế phẩm chứa vi sinh vật có lợi giúp tăng khả năng cung cấp dinh dưỡng cho cây
+Nông nghiệp,Nấm đối kháng Trichoderma,Hỗ trợ kiểm soát một số nấm gây bệnh cây
+Nông nghiệp,Đột biến tạo giống,Tạo biến dị di truyền bằng tác nhân gây đột biến để chọn giống mong muốn
+Nông nghiệp,Thủy canh,"Trồng cây không cần đất, cung cấp dinh dưỡng cho rễ bằng dung dịch"
+Nông nghiệp,Khí canh,Phun sương dinh dưỡng vào rễ cây treo trong không khí
+Nông nghiệp,Bẫy pheromone,Dùng tín hiệu hóa học hấp dẫn côn trùng để theo dõi hoặc kiểm soát sâu hại
+Nông nghiệp,Tủ sinh trưởng,Kiểm soát ánh sáng và nhiệt độ để nghiên cứu cây
+Nông nghiệp,Máy đo quang hợp,Đánh giá trao đổi khí của lá
+Nông nghiệp,Diệp lục,Sắc tố hấp thụ ánh sáng cho quang hợp
+Nông nghiệp,Lúa vàng,Giống lúa biến đổi gene để tạo beta-carotene trong nội nhũ hạt
+Nông nghiệp,Khí khổng,Điều tiết trao đổi khí và thoát hơi nước ở lá
+Nông nghiệp,Nốt sần cây họ đậu,Nơi cộng sinh với vi khuẩn cố định đạm
+Nông nghiệp,Ủ chua thức ăn,Bảo quản thức ăn xanh nhờ lên men acid lactic
+Nông nghiệp,Thụ phấn,Chuyển hạt phấn từ bao phấn đến đầu nhụy ở thực vật có hoa
+Nông nghiệp,Ghép cây,Kết hợp phần thân hoặc chồi với gốc của cây khác
+Nông nghiệp,Auxin,Nhóm hormone thực vật thường được dùng để kích thích tạo rễ trong nuôi cấy mô
+Nông nghiệp,Cytokinin,Nhóm hormone thực vật thường được dùng để kích thích tạo chồi trong nuôi cấy mô
+Nông nghiệp,Bacillus thuringiensis (Bt),Loài vi khuẩn tạo protein có độc tính với một số nhóm côn trùng
+Nông nghiệp,Khoai tây,Cây trồng có thân củ dưới đất tích lũy nhiều tinh bột
+Nông nghiệp,Dâu tây,Cây có thể nhân giống tự nhiên bằng thân bò
+Nông nghiệp,Lan hồ điệp,Cây cảnh thường được nhân giống hàng loạt bằng nuôi cấy mô
+Nông nghiệp,Mô sẹo (callus),Khối tế bào thực vật chưa biệt hóa rõ hình thành trong nuôi cấy
+Nông nghiệp,Phôi soma,Cấu trúc giống phôi phát triển từ tế bào sinh dưỡng thực vật
+Nông nghiệp,Mô phân sinh,Vùng chứa tế bào thực vật có khả năng phân chia mạnh
+Nông nghiệp,Môi trường MS,Công thức môi trường dinh dưỡng phổ biến trong nuôi cấy mô thực vật
+Nông nghiệp,Vườn ươm,Nơi chăm sóc cây giống trước khi đưa ra nơi trồng chính thức
+Nông nghiệp,Thuần dưỡng cây cấy mô,Giúp cây nuôi trong bình thích nghi dần với điều kiện bên ngoài
+Nông nghiệp,Giâm cành,Tạo cây mới từ đoạn cành có khả năng ra rễ
+Nông nghiệp,Chiết cành,Kích thích cành ra rễ khi vẫn còn gắn trên cây mẹ
+Nông nghiệp,Hạt giống lai F1,Hạt thuộc thế hệ con đầu tiên của phép lai giữa hai dòng bố mẹ
+Nông nghiệp,Ưu thế lai,Hiện tượng con lai biểu hiện một số tính trạng vượt trội so với bố mẹ
+Nông nghiệp,Chọn giống bằng chỉ thị phân tử,Dùng dấu hiệu DNA liên kết tính trạng để hỗ trợ chọn cá thể
+Nông nghiệp,Ngô Bt,Giống ngô mang gene tạo protein Bt giúp chống một số sâu hại
+Nông nghiệp,Đu đủ kháng virus PRSV,Giống đu đủ được phát triển để chống virus đốm vòng
+Nông nghiệp,Gạo giàu sắt,Hạt gạo được cải thiện hàm lượng sắt nhằm hỗ trợ dinh dưỡng
+Nông nghiệp,Cây chịu mặn,Cây có khả năng sinh trưởng trong điều kiện đất hoặc nước chứa nhiều muối
+Nông nghiệp,Cây chịu hạn,Cây có khả năng duy trì sinh trưởng khi nguồn nước hạn chế
+Nông nghiệp,Nấm rễ cộng sinh,Nấm liên kết với rễ giúp nhiều cây tăng hấp thu khoáng
+Nông nghiệp,Phân hữu cơ,Vật liệu bón đất có nguồn gốc hữu cơ cung cấp dinh dưỡng cho cây
+Nông nghiệp,Phân xanh,Cây hoặc sinh khối cây được vùi vào đất để cải thiện độ phì
+Nông nghiệp,Luân canh,Trồng các loại cây khác nhau nối tiếp trên cùng diện tích
+Nông nghiệp,Xen canh,Trồng nhiều loại cây đồng thời trên cùng diện tích
+Nông nghiệp,Tưới nhỏ giọt,Cấp nước từ từ trực tiếp gần vùng rễ cây
+Nông nghiệp,Cảm biến độ ẩm đất,Theo dõi lượng nước trong đất để hỗ trợ quyết định tưới
+Nông nghiệp,Bẫy dính vàng,Dùng bề mặt màu vàng có keo để thu hút và giữ một số côn trùng
+Nông nghiệp,Bọ rùa,Thiên địch có thể ăn rệp hại cây
+Nông nghiệp,Ong ký sinh Trichogramma,Thiên địch đẻ trứng vào trứng của một số sâu hại
+Nông nghiệp,Nấm Beauveria bassiana,Nấm có thể gây bệnh cho nhiều loài côn trùng
+Nông nghiệp,Virus NPV,Virus gây bệnh đa diện nhân ở một số sâu non côn trùng
+Nông nghiệp,Azadirachtin,Hoạt chất từ cây neem có thể ảnh hưởng đến ăn và phát triển của côn trùng
+Nông nghiệp,Gibberellin,Nhóm hormone thực vật thúc đẩy kéo dài thân và hỗ trợ nảy mầm
+Nông nghiệp,Ethylene,Hormone dạng khí thúc đẩy chín ở nhiều loại quả
+Nông nghiệp,Acid abscisic (ABA),Hormone tham gia đóng khí khổng khi cây thiếu nước
+Nông nghiệp,Máy đo diệp lục SPAD,Ước tính tương đối lượng sắc tố xanh trong lá
+Nông nghiệp,Bảo quản lạnh nông sản,Làm chậm hô hấp và nhiều quá trình hư hỏng sau thu hoạch
+Nông nghiệp,Thụ tinh nhân tạo vật nuôi,Đưa tinh dịch vào đường sinh dục con cái bằng kỹ thuật hỗ trợ sinh sản
+Nông nghiệp,Cấy truyền phôi,Chuyển phôi vào con nhận để tiếp tục phát triển trong tử cung
+Nông nghiệp,Ngân hàng giống,Lưu giữ nguồn vật liệu di truyền phục vụ bảo tồn và chọn giống
+Công nghiệp sinh học,Thiết bị phản ứng sinh học (Bioreactor),Thiết bị nuôi tế bào hoặc vi sinh vật trong điều kiện được kiểm soát
+Công nghiệp sinh học,Lên men ethanol,Chuyển hóa đường thành cồn nhờ vi sinh vật
+Công nghiệp sinh học,Amylase,Phân giải tinh bột
+Công nghiệp sinh học,Protease,Phân giải protein
+Công nghiệp sinh học,Lipase,Phân giải chất béo
+Công nghiệp sinh học,Cellulase,Phân giải cellulose
+Công nghiệp sinh học,Máy đông khô,Loại nước khỏi mẫu đông lạnh chủ yếu bằng thăng hoa
+Công nghiệp sinh học,Máy ly tâm,Tách các thành phần trong mẫu nhờ lực ly tâm
+Công nghiệp sinh học,Thạch dừa,Sản phẩm chứa cellulose do vi khuẩn tổng hợp trong quá trình lên men
+Công nghiệp sinh học,Nhựa sinh học PHA,Polymer có thể được một số vi sinh vật tổng hợp
+Công nghiệp sinh học,Protein tái tổ hợp,Protein được sản xuất nhờ biểu hiện gene bằng công nghệ DNA tái tổ hợp
+Công nghiệp sinh học,Men bánh mì công nghiệp,Chế phẩm nấm men giúp tạo khí CO₂ làm nở bột bánh
+Công nghiệp sinh học,Chất hoạt động bề mặt sinh học,Chất có nguồn gốc sinh học giúp giảm sức căng bề mặt
+Công nghiệp sinh học,Acid citric,"Acid hữu cơ tạo vị chua, thường được sản xuất bằng lên men nấm mốc"
+Công nghiệp sinh học,Xanthan gum,Polysaccharide vi sinh dùng làm chất tạo độ nhớt
+Công nghiệp sinh học,Biodiesel,"Nhiên liệu gồm các ester acid béo, thường được sản xuất từ dầu hoặc mỡ"
+Công nghiệp sinh học,Sấy phun,Chuyển dịch lỏng thành bột bằng phun vào dòng khí nóng
+Công nghiệp sinh học,Cô quay chân không,Loại dung môi bằng bay hơi ở áp suất thấp
+Công nghiệp sinh học,Cảm biến sinh học,Dùng thành phần nhận diện sinh học để tạo tín hiệu đo
+Công nghiệp sinh học,Vitamin B12 công nghiệp,Vitamin có thể được sản xuất ở quy mô lớn bằng lên men vi khuẩn
+Công nghiệp sinh học,Enzyme pectinase,Phân giải pectin giúp hỗ trợ làm trong nước quả
+Công nghiệp sinh học,Enzyme xylanase,Phân giải xylan trong thành tế bào thực vật
+Công nghiệp sinh học,Enzyme phytase,Phân giải phytate giúp giải phóng phosphate trong thức ăn
+Công nghiệp sinh học,Enzyme catalase,Phân giải hydrogen peroxide thành nước và oxy
+Công nghiệp sinh học,Enzyme laccase,Xúc tác oxy hóa nhiều hợp chất phenol nhờ oxy
+Công nghiệp sinh học,Enzyme chymosin,Làm đông sữa bằng cách cắt đặc hiệu kappa-casein
+Công nghiệp sinh học,Enzyme glucose isomerase,Chuyển glucose thành fructose trong sản xuất siro
+Công nghiệp sinh học,Enzyme invertase,Thủy phân sucrose thành glucose và fructose
+Công nghiệp sinh học,Enzyme transglutaminase,Tạo liên kết giữa các chuỗi protein giúp thay đổi cấu trúc sản phẩm
+Công nghiệp sinh học,Acid lactic công nghiệp,Acid hữu cơ có thể được dùng làm nguyên liệu sản xuất nhựa PLA
+Công nghiệp sinh học,Nhựa PLA,Polymer được tạo từ acid lactic hoặc lactide
+Công nghiệp sinh học,Acid acetic,Thành phần acid chính tạo vị chua đặc trưng của giấm
+Công nghiệp sinh học,Acid gluconic,Acid hữu cơ có thể tạo ra bằng oxy hóa glucose
+Công nghiệp sinh học,Glutamate,Amino acid tạo vị umami đặc trưng
+Công nghiệp sinh học,Lysine công nghiệp,Amino acid thường được bổ sung vào thức ăn chăn nuôi
+Công nghiệp sinh học,Riboflavin (vitamin B2),Vitamin màu vàng có thể sản xuất bằng lên men vi sinh vật
+Công nghiệp sinh học,Glycerol,Chất giữ ẩm có ba nhóm hydroxyl thường dùng trong mỹ phẩm
+Công nghiệp sinh học,Sorbitol,Đường rượu dùng làm chất tạo ngọt và giữ ẩm
+Công nghiệp sinh học,Hyaluronic acid,Polysaccharide giữ nước dùng trong nhiều sản phẩm chăm sóc da
+Công nghiệp sinh học,Collagen,Protein cấu trúc quan trọng của mô liên kết
+Công nghiệp sinh học,Gelatin,Sản phẩm thu được từ quá trình biến tính và thủy phân một phần collagen
+Công nghiệp sinh học,Chitosan,Polymer thu được bằng khử acetyl chitin từ vỏ giáp xác hoặc nấm
+Công nghiệp sinh học,Alginate,Polysaccharide từ tảo nâu có khả năng tạo gel với ion canxi
+Công nghiệp sinh học,Agar,Chất tạo gel chiết từ một số tảo đỏ
+Công nghiệp sinh học,Carrageenan,Polysaccharide từ tảo đỏ dùng để tạo gel hoặc ổn định thực phẩm
+Công nghiệp sinh học,Spirulina dạng bột,Sinh khối vi khuẩn lam thường được sử dụng làm nguyên liệu bổ sung dinh dưỡng
+Công nghiệp sinh học,Mycoprotein,Nguyên liệu giàu protein được sản xuất từ sinh khối nấm sợi
+Công nghiệp sinh học,Thịt nuôi cấy,Sản phẩm hướng tới tạo mô thịt từ tế bào động vật nuôi ngoài cơ thể
+Công nghiệp sinh học,Lên men chính xác,Dùng vi sinh vật được thiết kế để sản xuất phân tử mục tiêu cụ thể
+Công nghiệp sinh học,Lên men chìm,Nuôi vi sinh vật trong môi trường dinh dưỡng dạng lỏng để tạo sản phẩm
+Công nghiệp sinh học,Lên men trạng thái rắn,Nuôi vi sinh vật trên nguyên liệu rắn có ít nước tự do
+Công nghiệp sinh học,Cấp khí trong lên men,Cung cấp oxy cho quá trình nuôi cấy hiếu khí
+Công nghiệp sinh học,Cánh khuấy,Bộ phận giúp trộn đều dịch nuôi trong thiết bị phản ứng sinh học
+Công nghiệp sinh học,Điện cực pH,Cảm biến dùng xác định pH của dịch nuôi cấy
+Công nghiệp sinh học,Cảm biến oxy hòa tan,Theo dõi lượng oxy hiện diện trong dịch nuôi
+Công nghiệp sinh học,Thiết bị trao đổi nhiệt,Truyền nhiệt giữa các dòng lưu chất để làm nóng hoặc làm lạnh
+Công nghiệp sinh học,Thiết bị đồng hóa,Làm giảm kích thước và phân bố đều các giọt hoặc hạt trong hỗn hợp
+Công nghiệp sinh học,Sắc ký,Tách các chất dựa trên sự phân bố khác nhau giữa pha tĩnh và pha động
+Công nghiệp sinh học,Siêu lọc,Tách các đại phân tử bằng màng có ngưỡng giữ theo kích thước
+Công nghiệp sinh học,Đóng gói vô trùng,Đưa sản phẩm vào bao bì vô trùng trong điều kiện kiểm soát nhiễm
+Môi trường,Bùn hoạt tính,Hỗn hợp các bông bùn giàu vi sinh vật dùng để xử lý nước thải
+Môi trường,Biogas,Hỗn hợp khí giàu methane tạo ra khi phân hủy kỵ khí
+Môi trường,Ủ compost,Phân hủy hiếu khí chất thải hữu cơ để tạo vật liệu cải tạo đất
+Môi trường,Xử lý nước thải kỵ khí,Dùng vi sinh vật phân hủy chất hữu cơ trong nước thải khi không có oxy
+Môi trường,Vi tảo,Sinh vật quang hợp có thể hấp thu dinh dưỡng trong nước
+Môi trường,Xử lý ô nhiễm bằng thực vật,"Dùng cây để loại bỏ, phân giải hoặc cố định chất ô nhiễm"
+Môi trường,Vi sinh vật phân giải dầu,Có khả năng chuyển hóa một số hydrocarbon trong dầu
+Môi trường,Nitrat hóa,Quá trình vi sinh vật oxy hóa amoni thành nitrit rồi nitrat
+Môi trường,Khử nitrat,Quá trình vi sinh vật khử nitrat thành các hợp chất nitơ dạng khí
+Môi trường,Vi khuẩn phân giải nhựa,Vi khuẩn có thể dùng sản phẩm phân giải một số loại nhựa làm nguồn dinh dưỡng
+Môi trường,Nước thải,"Nước đã qua sử dụng, có thể chứa chất ô nhiễm cần xử lý"
+Môi trường,PETase,Enzyme có khả năng phân giải nhựa PET
+Môi trường,Than hoạt tính,Vật liệu hấp phụ một số chất ô nhiễm
+Môi trường,Màng lọc,Giữ lại các thành phần không đi qua được màng
+Môi trường,Khử trùng UV,Dùng tia tử ngoại để bất hoạt vi sinh vật
+Môi trường,Đất ngập nước nhân tạo,Hệ thống mô phỏng đất ngập nước để xử lý nước thải
+Môi trường,Phú dưỡng,Tình trạng dư thừa dinh dưỡng gây phát triển mạnh tảo và sinh vật quang hợp
+Môi trường,Vi nhựa,Các hạt hoặc mảnh nhựa có kích thước nhỏ hơn 5 mm
+Môi trường,Khí CO₂,Khí nhà kính được thực vật sử dụng làm nguồn carbon trong quang hợp
+Môi trường,Đa dạng sinh học,"Sự phong phú của gene, loài và hệ sinh thái"
+Môi trường,Tái chế nhựa,Chế biến chất thải nhựa thành nguyên liệu hoặc sản phẩm sử dụng lại
+Môi trường,Tái sử dụng,Dùng lại vật dụng mà không nhất thiết chế biến thành nguyên liệu mới
+Môi trường,Phân loại rác tại nguồn,Tách các nhóm chất thải ngay tại nơi phát sinh
+Môi trường,Rác hữu cơ,Chất thải như rau quả thừa có thể được phân hủy sinh học
+Môi trường,Rác điện tử,Thiết bị điện và điện tử bị thải bỏ
+Môi trường,Chất thải nguy hại,Chất thải có đặc tính như độc hại hoặc ăn mòn cần quản lý riêng
+Môi trường,Nước rỉ rác,Dịch lỏng phát sinh khi nước đi qua hoặc thoát ra từ khối rác
+Môi trường,Bãi chôn lấp hợp vệ sinh,Nơi chứa chất thải có hệ thống kiểm soát nước rỉ và khí thải
+Môi trường,Khí methane (CH₄),Khí nhà kính dễ cháy là thành phần chính của khí thiên nhiên
+Môi trường,Khí nitrous oxide (N₂O),Khí nhà kính có thể phát sinh từ đất nông nghiệp và xử lý nước thải
+Môi trường,Mưa acid,Mưa có tính acid tăng do các chất ô nhiễm như SO₂ và NOₓ
+Môi trường,Hiệu ứng nhà kính,Hiện tượng khí quyển giữ lại một phần nhiệt bức xạ từ bề mặt Trái Đất
+Môi trường,Dấu chân carbon,Tổng phát thải khí nhà kính quy đổi CO₂ tương đương của một hoạt động
+Môi trường,Bể hấp thụ carbon,Hệ thống hấp thụ nhiều carbon hơn lượng nó phát thải trong khoảng thời gian xét
+Môi trường,Rừng ngập mặn,Hệ sinh thái ven biển giúp giảm sóng và lưu trữ carbon
+Môi trường,San hô,Động vật biển tạo rạn là nơi cư trú của nhiều sinh vật khác
+Môi trường,Tảo nở hoa có hại,Sự gia tăng mạnh của tảo có thể tạo độc tố hoặc gây hại hệ sinh thái
+Môi trường,Thiếu oxy trong nước,Tình trạng oxy hòa tan thấp gây bất lợi cho nhiều sinh vật thủy sinh
+Môi trường,Kim loại nặng trong môi trường,Nhóm kim loại như chì và cadmium có thể gây độc ở mức phơi nhiễm nhất định
+Môi trường,Tích lũy sinh học,Sự tích tụ chất trong cơ thể sinh vật theo thời gian
+Môi trường,Khuếch đại sinh học,Sự tăng nồng độ chất ô nhiễm bền qua các bậc dinh dưỡng
+Môi trường,Chuỗi thức ăn,Trình tự truyền vật chất và năng lượng qua quan hệ ăn và bị ăn
+Môi trường,Sinh vật chỉ thị,Sinh vật có đặc điểm phản ánh tình trạng môi trường
+Môi trường,Địa y,Tổ hợp cộng sinh giữa nấm và sinh vật quang hợp có thể chỉ thị chất lượng không khí
+Môi trường,Giun đất,Động vật giúp xáo trộn đất và phân giải vật chất hữu cơ
+Môi trường,Ủ phân bằng giun,Dùng giun cùng vi sinh vật chuyển chất hữu cơ thành phân trùn
+Môi trường,Than sinh học (biochar),Vật liệu giàu carbon tạo bằng nhiệt phân sinh khối trong điều kiện hạn chế oxy
+Môi trường,Cỏ vetiver,Cây có hệ rễ sâu giúp hạn chế xói mòn đất
+Môi trường,Bèo tây,Thực vật nổi có thể hấp thu dinh dưỡng trong nước nhưng dễ phát triển xâm lấn
+Môi trường,Cây dương xỉ Pteris vittata,Loài thực vật có khả năng tích lũy arsen ở mức cao
+Môi trường,Vi khuẩn khử sulfate,Vi khuẩn sử dụng sulfate làm chất nhận electron và có thể tạo sulfide
+Môi trường,Vi sinh vật tạo methane,Nhóm vi sinh vật cổ (Archaea) tạo CH₄ trong môi trường thiếu oxy
+Môi trường,Bể lắng,Tách các hạt lơ lửng có khả năng lắng nhờ trọng lực
+Môi trường,Bể sục khí,Cung cấp oxy cho quá trình xử lý nước bằng vi sinh vật hiếu khí
+Môi trường,Song chắn rác,Giữ lại vật rắn kích thước lớn ở đầu hệ thống xử lý nước thải
+Môi trường,Lọc cát,Cho nước đi qua lớp cát để giữ một phần hạt lơ lửng
+Môi trường,Màng thẩm thấu ngược,Dùng áp suất để tách nước khỏi nhiều chất hòa tan qua màng chọn lọc
+Môi trường,Ozone,Chất oxy hóa mạnh có thể dùng khử trùng nước
+Môi trường,Pin nhiên liệu vi sinh,Thiết bị khai thác electron từ chuyển hóa của vi sinh vật để tạo dòng điện
+Môi trường,Nhựa có khả năng phân hủy sinh học,Vật liệu polymer có thể bị vi sinh vật phân giải trong điều kiện phù hợp
