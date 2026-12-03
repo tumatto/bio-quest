@@ -1,0 +1,3 @@
+Giải nén ZIP, upload các file và thư mục bên trong lên repository bio-quest, không upload thư mục bao ngoài. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+BIO MATCH: ngân hàng questions(3).csv 360 cặp, chưa áp dụng vòng hiệu chỉnh cuối. Lịch sử mới độc lập.
+BIO PUZZLE: bản thử nghiệm 12 hình hoạt hình cũ, chưa có 60 ảnh thực tế không nhãn.
