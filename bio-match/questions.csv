@@ -26,7 +26,7 @@ Y dược,Erythropoietin (EPO),Hormone kích thích cơ thể tạo hồng cầu
 Y dược,Hormone tăng trưởng (GH),Hormone tuyến yên thúc đẩy tăng trưởng cơ thể
 Y dược,Glucagon,Hormone giúp tăng đường huyết khi cần thiết
 Y dược,Melatonin,Hormone tham gia điều hòa nhịp ngủ và thức
-Y dược,Oxytocin,Hormone kích thích co tử cung và phản xạ tiết sữa
+Y dược,Oxytocin,Hormone kích thích co tử cung và tống sữa từ tuyến vú
 Y dược,Albumin huyết thanh,Protein huyết tương góp phần duy trì áp suất keo của máu
 Y dược,Fibrin,Protein tạo mạng lưới trong cục máu đông
 Y dược,Kháng nguyên,Chất hoặc cấu trúc được hệ miễn dịch nhận diện đặc hiệu
@@ -46,7 +46,7 @@ Y dược,Viên sắt bổ sung,Cung cấp sắt để hỗ trợ tổng hợp h
 Y dược,Prebiotic,Cơ chất được vi sinh vật của cơ thể sử dụng chọn lọc và mang lại lợi ích sức khỏe
 Y dược,Vaccine giải độc tố,Chứa độc tố vi khuẩn đã được bất hoạt độc tính để tạo miễn dịch
 Y dược,Xét nghiệm ELISA,Dùng phản ứng nhận diện miễn dịch kết hợp tín hiệu enzyme để phân tích mẫu
-Y dược,Que thử kháng nguyên,Phát hiện nhanh protein đặc hiệu của tác nhân cần xét nghiệm
+Y dược,Que thử kháng nguyên,Phát hiện nhanh kháng nguyên đích trong mẫu
 Y dược,Xét nghiệm nhóm máu ABO,Xác định sự hiện diện của kháng nguyên A và B trên hồng cầu
 Y dược,Điện tâm đồ,Ghi nhận hoạt động điện của tim
 Y dược,Máy đo SpO₂,Ước tính độ bão hòa oxy của hemoglobin trong máu động mạch
@@ -64,7 +64,7 @@ Vi sinh vật,Vi khuẩn lactic,Tạo acid lactic trong lên men
 Vi sinh vật,Đĩa Petri,"Dụng cụ dạng đĩa có nắp, dùng chứa môi trường nuôi cấy hoặc mẫu"
 Vi sinh vật,Vi khuẩn đường ruột,"Vi khuẩn sống trong ruột, một số giúp tiêu hóa và bảo vệ sức khỏe"
 Vi sinh vật,Khuẩn lạc,Cụm tế bào vi sinh vật phát triển trên môi trường rắn
-Vi sinh vật,Bào tử,Cấu trúc giúp một số vi sinh vật tồn tại hoặc sinh sản
+Vi sinh vật,Bào tử,Cấu trúc sinh sản hoặc phát tán của nhiều loài nấm; nội bào tử vi khuẩn có chức năng tồn tại
 Vi sinh vật,Virus cúm,Tác nhân gây bệnh cúm ở người và một số động vật
 Vi sinh vật,Kháng sinh đồ,Đánh giá mức độ nhạy cảm của vi khuẩn với kháng sinh
 Vi sinh vật,Nồi hấp tiệt trùng,Tiệt trùng bằng hơi nước ở nhiệt độ và áp suất cao
@@ -82,9 +82,9 @@ Vi sinh vật,Vi sinh vật kỵ khí,Vi sinh vật có thể sinh trưởng khi
 Vi sinh vật,Kính hiển vi quang học,Dùng ánh sáng và hệ thấu kính để quan sát vật thể nhỏ
 Vi sinh vật,Micropipette,Hút và chuyển thể tích chất lỏng rất nhỏ một cách chính xác
 Vi sinh vật,Máy vortex,Trộn nhanh chất lỏng trong ống bằng chuyển động xoáy
-Vi sinh vật,Tủ an toàn sinh học cấp II,Bảo vệ người thao tác và mẫu bằng dòng khí được lọc thích hợp
+Vi sinh vật,Tủ an toàn sinh học cấp II,"Bảo vệ người thao tác, mẫu và môi trường bằng hệ thống dòng khí lọc"
 Vi sinh vật,Que tăm bông lấy mẫu,Thu mẫu từ bề mặt bằng đầu bông
-Vi sinh vật,Dầu soi kính hiển vi,Giảm khúc xạ ánh sáng giữa tiêu bản và vật kính dầu
+Vi sinh vật,Dầu soi kính hiển vi,Giảm chênh lệch chiết suất giữa tiêu bản và vật kính dầu
 Vi sinh vật,Lam kính,Tấm kính phẳng dùng đặt mẫu quan sát dưới kính hiển vi
 Vi sinh vật,Lamen,Tấm kính mỏng phủ lên mẫu trên lam kính
 Vi sinh vật,Môi trường lỏng,Môi trường dinh dưỡng nuôi vi sinh vật không có chất làm đông
@@ -106,13 +106,13 @@ Vi sinh vật,Vi sinh vật ưa nhiệt,Sinh trưởng tốt ở nhiệt độ t
 Vi sinh vật,Vi sinh vật ưa mặn,Thích nghi với môi trường có nồng độ muối cao
 Vi sinh vật,Vi sinh vật ưa acid,Sinh trưởng tối ưu trong môi trường pH thấp
 Vi sinh vật,Escherichia coli,Loài vi khuẩn đường ruột thường được dùng làm sinh vật mô hình trong nghiên cứu gene
-Vi sinh vật,Lactobacillus delbrueckii subsp. bulgaricus,Vi khuẩn thường phối hợp với liên cầu khuẩn để làm sữa chua
-Vi sinh vật,Penicillium roqueforti,Nấm mốc góp phần tạo vân xanh và hương vị phô mai xanh
-Vi sinh vật,Aspergillus oryzae,Nấm mốc koji dùng trong sản xuất tương và miso
+Vi sinh vật,Vi khuẩn sữa chua,Vi khuẩn lactic phối hợp lên men lactose trong sữa
+Vi sinh vật,Nấm mốc thực phẩm,Một số nấm sợi được chọn làm giống để tạo hương vị thực phẩm lên men
+Vi sinh vật,Aspergillus oryzae,Nấm mốc thực phẩm dùng trong sản xuất tương đậu nành
 Vi sinh vật,Acetobacter,Chi vi khuẩn có thể oxy hóa ethanol thành acid acetic
 Vi sinh vật,Rhizobium,Chi vi khuẩn thường cộng sinh tạo nốt sần ở cây họ đậu
 Vi sinh vật,Vi khuẩn lam,Nhóm vi khuẩn có khả năng quang hợp giải phóng oxy
-Vi sinh vật,Động vật nguyên sinh,Nhóm sinh vật nhân thực đơn bào có nhiều loài di chuyển và ăn mồi
+Vi sinh vật,Động vật nguyên sinh,"Nhóm sinh vật nhân thực chủ yếu đơn bào, nhiều loài ăn các sinh vật nhỏ hơn"
 Vi sinh vật,Capsid,Vỏ protein bao quanh vật liệu di truyền của virus
 Vi sinh vật,Virus HIV,Tác nhân gây suy giảm miễn dịch mắc phải ở người
 Vi sinh vật,Virus dại,Virus gây bệnh dại ảnh hưởng nghiêm trọng đến hệ thần kinh
@@ -137,7 +137,7 @@ Gene & tế bào,Nguyên phân,Quá trình phân chia nhân giúp duy trì số 
 Gene & tế bào,Giảm phân,Giảm số lượng nhiễm sắc thể đi một nửa
 Gene & tế bào,Đột biến,Sự thay đổi trình tự DNA
 Gene & tế bào,Enzyme,Chất xúc tác sinh học
-Gene & tế bào,NanoDrop,Thiết bị đo nồng độ DNA hoặc RNA bằng hấp thụ ánh sáng với khoảng 1–2 µL mẫu
+Gene & tế bào,NanoDrop,Thiết bị ước tính nồng độ DNA hoặc RNA bằng hấp thụ ánh sáng với thể tích mẫu rất nhỏ
 Gene & tế bào,Nuôi cấy tế bào,Duy trì và phát triển tế bào ngoài cơ thể trong điều kiện kiểm soát
 Gene & tế bào,Gene,Đoạn DNA mang thông tin tạo sản phẩm chức năng
 Gene & tế bào,Nhiễm sắc thể,Cấu trúc chứa DNA và protein tổ chức thông tin di truyền
@@ -159,7 +159,7 @@ Gene & tế bào,Enzyme cắt giới hạn,Cắt DNA tại hoặc gần trình t
 Gene & tế bào,Codon,Bộ ba nucleotide trên mRNA mã hóa amino acid hoặc tín hiệu kết thúc
 Gene & tế bào,Amino acid,Đơn vị cấu tạo của chuỗi polypeptide
 Gene & tế bào,Promoter,Vùng DNA giúp khởi đầu quá trình phiên mã
-Gene & tế bào,Intron,Đoạn RNA tiền thân thường bị loại bỏ khi cắt nối RNA
+Gene & tế bào,Intron,Đoạn trình tự được phiên mã nhưng thường bị loại bỏ khi cắt nối RNA
 Gene & tế bào,Exon,Đoạn trình tự được giữ lại trong RNA trưởng thành sau cắt nối
 Gene & tế bào,Telomere,Cấu trúc bảo vệ đầu mút nhiễm sắc thể tuyến tính
 Gene & tế bào,Histone,Protein giúp DNA ở tế bào nhân thực đóng gói thành chromatin
@@ -174,7 +174,7 @@ Gene & tế bào,Apoptosis,Quá trình chết tế bào theo chương trình
 Gene & tế bào,Thụ tinh,Sự kết hợp giao tử để tạo hợp tử
 Gene & tế bào,Hợp tử,Tế bào đầu tiên hình thành sau thụ tinh
 Gene & tế bào,Giải trình tự DNA,Xác định thứ tự các nucleotide trong đoạn DNA
-Gene & tế bào,Dấu vân tay DNA,Phân biệt cá thể dựa trên các đặc điểm biến thiên của DNA
+Gene & tế bào,Dấu vân tay DNA,Phân tích các vùng DNA biến thiên để hỗ trợ phân biệt cá thể
 Gene & tế bào,Protein GFP,Protein phát huỳnh quang xanh dùng làm dấu chỉ thị sinh học
 Gene & tế bào,Điện biến nạp,Dùng xung điện để hỗ trợ đưa vật liệu vào tế bào
 Gene & tế bào,Vector virus,Virus được cải biến để vận chuyển vật liệu di truyền vào tế bào đích
@@ -211,7 +211,7 @@ Nông nghiệp,Thuần dưỡng cây cấy mô,Giúp cây nuôi trong bình thí
 Nông nghiệp,Giâm cành,Tạo cây mới từ đoạn cành có khả năng ra rễ
 Nông nghiệp,Chiết cành,Kích thích cành ra rễ khi vẫn còn gắn trên cây mẹ
 Nông nghiệp,Hạt giống lai F1,Hạt thuộc thế hệ con đầu tiên của phép lai giữa hai dòng bố mẹ
-Nông nghiệp,Ưu thế lai,Hiện tượng con lai biểu hiện một số tính trạng vượt trội so với bố mẹ
+Nông nghiệp,Ưu thế lai,Hiện tượng con lai có một số tính trạng vượt trội so với trung bình bố mẹ hoặc bố mẹ tốt hơn
 Nông nghiệp,Chọn giống bằng chỉ thị phân tử,Dùng dấu hiệu DNA liên kết tính trạng để hỗ trợ chọn cá thể
 Nông nghiệp,Ngô Bt,Giống ngô mang gene tạo protein Bt giúp chống một số sâu hại
 Nông nghiệp,Đu đủ kháng virus PRSV,Giống đu đủ được phát triển để chống virus đốm vòng
@@ -285,7 +285,7 @@ Công nghiệp sinh học,Alginate,Polysaccharide từ tảo nâu có khả năn
 Công nghiệp sinh học,Agar,Chất tạo gel chiết từ một số tảo đỏ
 Công nghiệp sinh học,Carrageenan,Polysaccharide từ tảo đỏ dùng để tạo gel hoặc ổn định thực phẩm
 Công nghiệp sinh học,Spirulina dạng bột,Sinh khối vi khuẩn lam thường được sử dụng làm nguyên liệu bổ sung dinh dưỡng
-Công nghiệp sinh học,Mycoprotein,Nguyên liệu giàu protein được sản xuất từ sinh khối nấm sợi
+Công nghiệp sinh học,Chao,"Thực phẩm từ đậu phụ lên men, thường có sự tham gia của nấm mốc thực phẩm"
 Công nghiệp sinh học,Thịt nuôi cấy,Sản phẩm hướng tới tạo mô thịt từ tế bào động vật nuôi ngoài cơ thể
 Công nghiệp sinh học,Lên men chính xác,Dùng vi sinh vật được thiết kế để sản xuất phân tử mục tiêu cụ thể
 Công nghiệp sinh học,Lên men chìm,Nuôi vi sinh vật trong môi trường dinh dưỡng dạng lỏng để tạo sản phẩm
@@ -307,7 +307,7 @@ Môi trường,Vi tảo,Sinh vật quang hợp có thể hấp thu dinh dưỡng
 Môi trường,Xử lý ô nhiễm bằng thực vật,"Dùng cây để loại bỏ, phân giải hoặc cố định chất ô nhiễm"
 Môi trường,Vi sinh vật phân giải dầu,Có khả năng chuyển hóa một số hydrocarbon trong dầu
 Môi trường,Nitrat hóa,Quá trình vi sinh vật oxy hóa amoni thành nitrit rồi nitrat
-Môi trường,Khử nitrat,Quá trình vi sinh vật khử nitrat thành các hợp chất nitơ dạng khí
+Môi trường,Khử nitrat thành khí,Quá trình vi sinh vật chuyển nitrat thành các dạng nitơ khí như N₂ hoặc N₂O
 Môi trường,Vi khuẩn phân giải nhựa,Vi khuẩn có thể dùng sản phẩm phân giải một số loại nhựa làm nguồn dinh dưỡng
 Môi trường,Nước thải,"Nước đã qua sử dụng, có thể chứa chất ô nhiễm cần xử lý"
 Môi trường,PETase,Enzyme có khả năng phân giải nhựa PET
@@ -334,7 +334,7 @@ Môi trường,Hiệu ứng nhà kính,Hiện tượng khí quyển giữ lại 
 Môi trường,Dấu chân carbon,Tổng phát thải khí nhà kính quy đổi CO₂ tương đương của một hoạt động
 Môi trường,Bể hấp thụ carbon,Hệ thống hấp thụ nhiều carbon hơn lượng nó phát thải trong khoảng thời gian xét
 Môi trường,Rừng ngập mặn,Hệ sinh thái ven biển giúp giảm sóng và lưu trữ carbon
-Môi trường,San hô,Động vật biển tạo rạn là nơi cư trú của nhiều sinh vật khác
+Môi trường,San hô,"Động vật biển thuộc ngành Ruột khoang, một số loài tạo rạn"
 Môi trường,Tảo nở hoa có hại,Sự gia tăng mạnh của tảo có thể tạo độc tố hoặc gây hại hệ sinh thái
 Môi trường,Thiếu oxy trong nước,Tình trạng oxy hòa tan thấp gây bất lợi cho nhiều sinh vật thủy sinh
 Môi trường,Kim loại nặng trong môi trường,Nhóm kim loại như chì và cadmium có thể gây độc ở mức phơi nhiễm nhất định
@@ -343,7 +343,7 @@ Môi trường,Khuếch đại sinh học,Sự tăng nồng độ chất ô nhi�
 Môi trường,Chuỗi thức ăn,Trình tự truyền vật chất và năng lượng qua quan hệ ăn và bị ăn
 Môi trường,Sinh vật chỉ thị,Sinh vật có đặc điểm phản ánh tình trạng môi trường
 Môi trường,Địa y,Tổ hợp cộng sinh giữa nấm và sinh vật quang hợp có thể chỉ thị chất lượng không khí
-Môi trường,Giun đất,Động vật giúp xáo trộn đất và phân giải vật chất hữu cơ
+Môi trường,Giun đất,"Động vật giúp xáo trộn đất, phân mảnh chất hữu cơ và hỗ trợ vi sinh vật phân hủy"
 Môi trường,Ủ phân bằng giun,Dùng giun cùng vi sinh vật chuyển chất hữu cơ thành phân trùn
 Môi trường,Than sinh học (biochar),Vật liệu giàu carbon tạo bằng nhiệt phân sinh khối trong điều kiện hạn chế oxy
 Môi trường,Cỏ vetiver,Cây có hệ rễ sâu giúp hạn chế xói mòn đất
